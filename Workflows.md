@@ -10,9 +10,9 @@ Here you'll find a list of step-by-step instructions for Restoration House workf
    - [ ] Drivers license
    - [ ] History of substance abuse
 5. ☎️ RH advocate 👩‍🏫 conducts an initial phone interview with potential participant 👪 and fills out an additional form with information from the initial intake form plus more. RH advocate 👩‍🏫 on the same call walks through next steps and date of next contact with potential participant 👪.
-- 💻 RH advocate 👩‍🏫 creates the participants account within Apricot 🍑 'Connect -> Participants -> Referrals -> View -> Unregistered -> Click new applicant name -> Select applicant -> Create Account' 
-- 🎥 RH advocate 👩‍🏫 sends participant 👪 a video to watch and answer questions about through Apricot 🍑 'Administrator -> New Direct Message -> Referrals -> Name -> Select Recipient -> Text and Email -> Write email and link video'
-- 👍 Participant confirms watching video with video questions
-- 📆 RH advocate 👩‍🏫 schedules an initial in-person meeting with participant 👪 through Google Calendar. 
-- 🤝 Participant 👪 visits Restoration House 🏠 in person.
-- 📓 Program directors 👩 fill out another form with the participant 👪 in person. 'My Apricot -> Profile -> Search forms -> Program interview -> Save record'
+6. 💻 RH advocate 👩‍🏫 creates the participants account within Apricot 🍑 'Connect -> Participants -> Referrals -> View -> Unregistered -> Click new applicant name -> Select applicant -> Create Account' 
+7. 🎥 RH advocate 👩‍🏫 sends participant 👪 a video to watch and answer questions about through Apricot 🍑 'Administrator -> New Direct Message -> Referrals -> Name -> Select Recipient -> Text and Email -> Write email and link video'
+8. 👍 Participant confirms watching video with video questions
+9. 📆 RH advocate 👩‍🏫 schedules an initial in-person meeting with participant 👪 through Google Calendar. 
+10. 🤝 Participant 👪 visits Restoration House 🏠 in person.
+11. 📓 Program directors 👩 fill out another form with the participant 👪 in person. 'My Apricot -> Profile -> Search forms -> Program interview -> Save record'
