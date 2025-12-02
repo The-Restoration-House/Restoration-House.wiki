@@ -17,3 +17,6 @@ Here you'll find a list of step-by-step instructions for Restoration House workf
 9. 📆 RH advocate 👩‍🏫 schedules an initial in-person meeting with participant 👪 through Google Calendar. 
 10. 🤝 Participant 👪 visits Restoration House 🏠 in person.
 11. 📓 Program directors 👩 fill out another form with the participant 👪 in person in Apricot 🍑. `My Apricot -> Profile -> Search forms -> Program interview -> Save record`
+12. RH advocate sends Applicant Screening Interview Participant Form 'Administrator -> New Direct Message -> Referrals -> Name -> Select Recipient -> Text and Email -> Write email and link Applicant Screening Interview Participant Form
+13. 📆 RH advocate 👩‍🏫 schedules an initial in-person meeting with participant 👪 through Google Calendar.
+14. 📓 Advocates 👩 fill out another form with the participant 👪 in person in Apricot 🍑. My Apricot -> Profile -> Search forms -> Applicant Screening Assessment Interview -> Save record`
