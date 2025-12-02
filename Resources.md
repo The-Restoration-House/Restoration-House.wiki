@@ -7,4 +7,4 @@
 ## Technology
 - [n8n](https://n8n.io/) - Open source alternative to Zapier
 - [pandoc](https://pandoc.org/) - If you need to convert files from one markup format into another, pandoc is your swiss-army knife
-- [SikuliX](http://www.sikulix.com/) - Automates anything you see on the screen of your desktop computer running Windows, Mac or some Linux/Unix
+- [SikuliX](http://www.sikulix.com/) - Automates anything you see on the screen of your desktop computer
