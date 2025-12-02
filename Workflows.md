@@ -6,9 +6,9 @@ Here you'll find a list of step-by-step instructions for Restoration House workf
 2. 📧 RH Advocate receives an email notification for a new potential participant. 
 3. 🍑 RH Advocate goes to Apricot and accesses the intake form 'My Apricot -> Search Records -> Participant Profile -> Referred Status -> Potential Participant Name'
 4. 👓 RH Advocate reviews form for basic eligibility requirements:
-[ ] Kids
-[ ] Drivers license
-[ ] History of substance abuse
+- [ ] Kids
+- [ ] Drivers license
+- [ ] History of substance abuse
 5. ☎️ 
 - View folder -> Initial Phone Interview
 - Combined client contact
